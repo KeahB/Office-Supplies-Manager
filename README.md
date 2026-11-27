@@ -1,3 +1,4 @@
+
 # Office Supplies Manager
 
 This is a simple PHP and MySQL app for tracking office supplies.
@@ -48,3 +49,5 @@ If the database and table already exist, you do not need to run this again. If t
 - `db.php` — connects the PHP pages to the MySQL database.
 - `style.css` — controls the page design.
 - `README.md` — setup and usage instructions.
+
+>>>>>>> e8afa220012b9cc2a3a7fb7fe275849278f44ca4
